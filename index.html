@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMLUNAR Studio | Web Design Modena</title>
+    <meta name="description"
+        content="IMLUNAR Studio — Siti web professionali per attività locali a Modena e provincia. Design strategico, consegna rapida, risultati concreti.">
+    <meta property="og:title" content="IMLUNAR Studio | Web Design Modena" />
+    <meta property="og:description" content="Siti web e applicazioni su misura per attività locali. Design strategico, risultati concreti." />
+    <meta property="og:image" content="https://imlunar.netlify.app/images/preview.png" />
+    <meta property="og:url" content="https://imlunar.netlify.app" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="IMLUNAR Studio | Web Design Modena" />
+    <meta name="twitter:description" content="Siti web e applicazioni su misura per attività locali. Design strategico, risultati concreti." />
+    <meta name="twitter:image" content="https://imlunar.netlify.app/images/preview.png" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.5/dist/dotlottie-wc.js" type="module"></script>
+
+    <!-- ==================== SCHEMA.ORG JSON-LD ==================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "IMLUNAR Studio",
+      "url": "https://imlunar.netlify.app",
+      "logo": "https://imlunar.netlify.app/favicon.svg",
+      "description": "Studio digitale indipendente a Modena. Siti web strategici e sistemi di prenotazione automatizzati per Palestre, Centri Estetici e attività locali.",
+      "email": "imlunarstudio@gmail.com",
+      "telephone": "+393447896683",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Modena",
+        "addressRegion": "Emilia-Romagna",
+        "addressCountry": "IT"
+      },
+      "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.6471,
+          "longitude": 10.9252
+        },
+        "geoRadius": "50000"
+      },
+      "sameAs": [
+        "https://www.tiktok.com/@imlunar_webdeveloper",
+        "https://www.instagram.com/imlunarstudio"
+      ],
+      "priceRange": "€€",
+      "openingHours": "Mo-Fr 09:00-18:00"
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto costa un sito web?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I prezzi variano in base alla complessità del progetto. Una landing page ottimizzata parte da €800, un sito vetrina completo da €1200. Per web app e gestionali su misura il preventivo è personalizzato. Rispondo entro 24 ore con una stima precisa per la tua situazione."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo ci vuole per avere il sito online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un sito vetrina standard è pronto in 7–14 giorni dalla raccolta dei contenuti. Progetti più complessi (web app, e-commerce) richiedono 4–8 settimane. I tempi dipendono anche dalla velocità con cui vengono forniti testi, immagini e feedback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso modificare i contenuti da solo dopo la consegna?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Realizzo ogni sito da zero, senza WordPress o template preconfezionati. Le modifiche le gestisco io: niente pannelli complicati da imparare. Per chi ha bisogno di aggiornamenti periodici c'è un pacchetto manutenzione mensile a partire da €30/mese."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Lavori solo a Modena o anche fuori provincia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lavoro con clienti in tutta Italia completamente da remoto: videochiamate, email e WhatsApp bastano per gestire tutto. La maggior parte dei clienti è in Emilia-Romagna, ma la distanza non è mai stata un problema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Il sito sarà mio al 100%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Assolutamente sì. Alla consegna vengono trasferiti tutti i file, le credenziali del dominio e dell'hosting. Nessun abbonamento forzato, nessuna dipendenza da piattaforme terze. Il sito è un tuo asset, non un affitto."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "IMLUNAR Studio",
+      "url": "https://imlunar.netlify.app"
+    }
+    </script>
+    <!-- ============================================================ -->
+</head>
+
+<body>
+
+    <header>
+        <nav class="container" aria-label="Navigazione principale">
+            <a href="#" class="logo">IMLUNAR<span style="color:var(--accent-color);">.</span></a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-label="Apri menu" aria-controls="primary-navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="nav-menu" id="primary-navigation">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#metodo">Metodo</a></li>
+                    <li><a href="#progetti">Portfolio</a></li>
+                    <li><a href="#servizi">Servizi</a></li>
+                    <li><a href="#chi-siamo">Lo Studio</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#blog">Risorse</a></li>
+                </ul>
+                <a href="#contatti" class="nav-cta">Richiedi Analisi</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ⚠️ Sostituisci 39TUONUMERO con il tuo numero (es. 393331234567) -->
+    <a href="https://wa.me/393447896683" target="_blank" class="whatsapp-float" aria-label="Scrivimi su WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <main>
+
+        <section id="hero" class="container">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-text">
+                <p
+                    style="color: var(--accent-color); font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 0.5rem;">
+                    Web Design · Modena e Provincia</p>
+                <h1>Basta perdere clienti per una presenza online disordinata.</h1>
+                <p>Costruisco la tua <strong>Vetrina Digitale</strong> che lavora H24 al posto tuo.
+                    Siti web strategici e sistemi di prenotazione automatizzati per Palestre, Centri Estetici
+                    e Attività di Modena che vogliono crescere.</p>
+                <a href="#progetti" class="btn btn-primary">Esplora il Portfolio</a>
+            </div>
+        </section>
+
+        <section id="metodo" class="container">
+            <h2>Il Metodo <span style="color: var(--accent-color);">All-in-One Clarity</span></h2>
+            <p class="method-intro">
+                Non creo semplici "siti web". Applico un protocollo proprietario per eliminare la confusione e
+                convertire i visitatori in clienti paganti.
+            </p>
+            <div class="method-grid">
+                <div class="method-card">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    <h4>1. Diagnosi & Ordine</h4>
+                    <p>Analizzo la tua presenza attuale e centralizzo tutto (info, orari, link) in un unico hub
+                        digitale professionale.</p>
+                </div>
+                <div class="method-card">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <h4>2. Design Strategico</h4>
+                    <p>Sviluppo interfacce bellissime ma funzionali, progettate per guidare l'utente alla
+                        prenotazione in meno di 3 click.</p>
+                </div>
+                <div class="method-card">
+                    <i class="fa-solid fa-rocket"></i>
+                    <h4>3. Automazione H24</h4>
+                    <p>Il tuo sito risponde alle domande frequenti e raccoglie contatti mentre tu lavori o dormi.
+                        Stop ai messaggi inutili su WhatsApp.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="progetti" class="container">
+            <h2>Portfolio & Demo</h2>
+            <p class="section-subtitle" style="text-align: center; margin-bottom: 2rem;">
+                Esplora i miei progetti dimostrativi. Ecco come applico strategia e design per risolvere
+                problemi reali in diversi settori.
+            </p>
+
+            <!-- FILTRI -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="tutti">Tutti</button>
+                <button class="filter-btn" data-filter="web-app">Web App</button>
+                <button class="filter-btn" data-filter="ristorazione">Ristorazione</button>
+                <button class="filter-btn" data-filter="fitness">Fitness</button>
+                <button class="filter-btn" data-filter="benessere">Benessere</button>
+                <button class="filter-btn" data-filter="professionisti">Professionisti</button>
+                <button class="filter-btn" data-filter="b2b">B2B</button>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- My Personal Gym (GIF) -->
+                <div class="project-card" data-category="web-app">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="images/IMG_3444.webp"
+                                alt="Schermata Login My Personal Gym">
+                        </div>
+                        <div class="slide active">
+                            <img src="images/IMG_3449.webp"
+                                alt="Schermata Register My Personal Gym">
+                        </div>
+                        <div class="slide active">
+                            <img src="images/IMG_3445.webp"
+                                alt="Schermata Dashboard My Personal Gym">
+                        </div>
+                        <div class="slide active">
+                            <img src="images/IMG_3446.webp"
+                                alt="Schermata Scheda My Personal Gym">
+                        </div>
+                        <div class="slide active">
+                            <img src="images/IMG_3450.webp"
+                                alt="Schermata Profilo My Personal Gym">
+                        </div>
+                        <button class="slider-btn prev">&#10094;</button>
+                        <button class="slider-btn next">&#10095;</button>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>My Personal Gym</h3>
+                        <div class="project-tags">
+                            <span class="tag">React 18</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Vite</span>
+                            <span class="tag">Tailwind CSS</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">PWA</span>
+                        </div>
+                        <p>Web app pensata per l'uso diretto in palestra. Gestione clienti, monitoraggio progressi e
+                            schede di allenamento interattive a portata di smartphone.</p>
+                        <a href="https://mypersonalgym-97a3b.web.app/dashboard" target="_blank"
+                            rel="noopener noreferrer" class="project-btn">Visita la Web App</a>
+                    </div>
+                </div>
+
+                <!-- Bella Napoli Premium -->
+                <div class="project-card" data-category="web-app ristorazione">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="images/bellanapolipremium.netlify.app_desktop.webp"
+                                alt="Anteprima desktop Bella Napoli Premium">
+                        </div>
+                        <div class="slide">
+                            <img src="images/bellanapolipremium.netlify.app_mobile.webp"
+                                alt="Anteprima mobile Bella Napoli Premium">
+                        </div>
+                        <button class="slider-btn prev">&#10094;</button>
+                        <button class="slider-btn next">&#10095;</button>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>Bella Napoli Premium</h3>
+                        <div class="project-tags">
+                            <span class="tag">React 18</span>
+                            <span class="tag">Vite</span>
+                            <span class="tag">Tailwind CSS</span>
+                            <span class="tag">Framer Motion</span>
+                            <span class="tag">Netlify</span>
+                        </div>
+                        <p>Piattaforma avanzata per la gestione degli ordini e menù digitale interattivo. Un'esperienza
+                            fluida e premium per i clienti della pizzeria.</p>
+                        <a href="https://bellanapolipremium.netlify.app" target="_blank" rel="noopener noreferrer"
+                            class="project-btn">Visita il Sito</a>
+                    </div>
+                </div>
+
+                <!-- Osteria della Ghirlandina -->
+                <div class="project-card" data-category="ristorazione">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="images/osteriaghirlandina.netlify.app_desktop.webp" alt="Anteprima desktop">
+                        </div>
+                        <div class="slide">
+                            <img src="images/osteriaghirlandina.netlify.app_mobile.webp" alt="Anteprima mobile">
+                        </div>
+                        <button class="slider-btn prev">&#10094;</button>
+                        <button class="slider-btn next">&#10095;</button>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>Osteria della Ghirlandina</h3>
+                        <div class="project-tags">
+                            <span class="tag">Ristorazione</span>
+                            <span class="tag">HTML · CSS · JS</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                        <p>Sito vetrina per ristorante locale: hero emozionale, menù del giorno e sezione
+                            contatti ottimizzata per prenotazioni dirette.</p>
+                        <a href="https://osteriaghirlandina.netlify.app" target="_blank" rel="noopener noreferrer"
+                            class="project-btn">Visita il Sito</a>
+                    </div>
+                </div>
+
+                <!-- Pizzeria Bella Napoli -->
+                <div class="project-card" data-category="ristorazione">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="images/pizzeriabellanapolidemo.netlify.app_desktop.webp"
+                                alt="Anteprima desktop Pizzeria">
+                        </div>
+                        <div class="slide">
+                            <img src="images/pizzeriabellanapolidemo.netlify.app_mobile.webp"
+                                alt="Anteprima mobile Pizzeria">
+                        </div>
+                        <button class="slider-btn prev">&#10094;</button>
+                        <button class="slider-btn next">&#10095;</button>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>Pizzeria Bella Napoli</h3>
+                        <div class="project-tags">
+                            <span class="tag">Ristorazione</span>
+                            <span class="tag">HTML · CSS · JS</span>
+                            <span class="tag">Menù Filtrabile</span>
+                        </div>
+                        <p>Menù interattivo con filtri per categoria, sezione recensioni Google e CTA diretta
+                            verso Deliveroo e telefono.</p>
+                        <a href="https://pizzeriabellanapolidemo.netlify.app" target="_blank" rel="noopener noreferrer"
+                            class="project-btn">Visita il Sito</a>
+                    </div>
+                </div>
+
+                <!-- GlowMe Estetica -->
+                <div class="project-card" data-category="benessere">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="images/glowmeesteticademo.netlify.app_desktop.webp"
+                                alt="Anteprima desktop GlowMe Estetica">
+                        </div>
+                        <div class="slide">
+                            <img src="images/glowmeesteticademo.netlify.app_mobile.webp"
+                                alt="Anteprima mobile GlowMe Estetica">
+                        </div>
+                        <button class="slider-btn prev">&#10094;</button>
+                        <button class="slider-btn next">&#10095;</button>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>GlowMe Estetica</h3>
+                        <div class="project-tags">
+                            <span class="tag">Benessere</span>
+                            <span class="tag">HTML · CSS · JS</span>
+                            <span class="tag">Gallery Risultati</span>
+                        </div>
+                        <p>Landing page per centro estetico con protocolli trattamenti, galleria
+                            prima/dopo e prenotazione diretta via WhatsApp.</p>
+                        <a href="https://glowmeesteticademo.netlify.app" target="_blank" rel="noopener noreferrer"
+                            class="project-btn">Visita il Sito</a>
+                    </div>
+                </div>
+
+                <!-- LineUp Fitness -->
+                <div class="project-card" data-category="fitness">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="images/fitnessdemowebsite.netlify.app_desktop.webp"
+                                alt="Anteprima desktop Palestra Fitness">
+                        </div>
+                        <div class="slide">
+                            <img src="images/fitnessdemowebsite.netlify.app_mobile.webp"
+                                alt="Anteprima mobile Palestra Fitness">
+                        </div>
+                        <button class="slider-btn prev">&#10094;</button>
+                        <button class="slider-btn next">&#10095;</button>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>LineUp Fitness</h3>
+                        <div class="project-tags">
+                            <span class="tag">Fitness</span>
+                            <span class="tag">HTML · CSS · JS</span>
+                            <span class="tag">Dark Mode</span>
+                        </div>
+                        <p>Landing page per palestra: hero ad alto impatto emotivo, accordion servizi
+                            e CTA iscrizione sempre visibile su ogni dispositivo.</p>
+                        <a href="https://fitnessdemowebsite.netlify.app" target="_blank" rel="noopener noreferrer"
+                            class="project-btn">Visita il Sito</a>
+                    </div>
+                </div>
+
+                <!-- Dott. Mario Rossi -->
+                <div class="project-card" data-category="professionisti">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="images/psicologidemo.netlify.app_Desktop.webp" alt="Anteprima desktop Psicologo">
+                        </div>
+                        <div class="slide">
+                            <img src="images/psicologidemo.netlify.app_Mobile.webp" alt="Anteprima mobile Psicologo">
+                        </div>
+                        <button class="slider-btn prev">&#10094;</button>
+                        <button class="slider-btn next">&#10095;</button>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>Dott. Mario Rossi — Psicologo</h3>
+                        <div class="project-tags">
+                            <span class="tag">Professionisti</span>
+                            <span class="tag">HTML · CSS · JS</span>
+                            <span class="tag">Tono Empatico</span>
+                        </div>
+                        <p>Sito per psicoterapeuta: copy centrato sull'empatia, percorso "come lavoro"
+                            in 3 step e FAQ per ridurre le resistenze al primo contatto.</p>
+                        <a href="https://psicologidemo.netlify.app/" target="_blank" rel="noopener noreferrer"
+                            class="project-btn">Visita il Sito</a>
+                    </div>
+                </div>
+
+                <!-- SIS Modena -->
+                <div class="project-card" data-category="b2b">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="images/sismodena.netlify.app_desktop.webp" alt="Anteprima desktop SIS Modena">
+                        </div>
+                        <div class="slide">
+                            <img src="images/sismodena.netlify.app_mobile.webp" alt="Anteprima mobile SIS Modena">
+                        </div>
+                        <button class="slider-btn prev">&#10094;</button>
+                        <button class="slider-btn next">&#10095;</button>
+                    </div>
+                    <div class="project-card-content">
+                        <h3>SIS Modena — Carpenteria Metallica</h3>
+                        <div class="project-tags">
+                            <span class="tag">B2B</span>
+                            <span class="tag">HTML · CSS · JS</span>
+                            <span class="tag">Galleria Lavori</span>
+                        </div>
+                        <p>Sito per carpenteria metallica B2B: galleria progetti reali, sezione
+                            certificazioni e form preventivo rapido per acquisire lead.</p>
+                        <a href="https://sismodena.netlify.app/" target="_blank" rel="noopener noreferrer"
+                            class="project-btn">Visita il Sito</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="chi-siamo" class="container about-section">
+            <div class="about-content">
+                <div class="about-animation">
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Progetti nel portfolio</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Settori diversi</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">Laurea</span>
+                            <span class="stat-label">in Informatica</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">24h</span>
+                            <span class="stat-label">Tempo di risposta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <div class="about-heading">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-users-viewfinder"></i>
+                        </div>
+                        <h2>Chi è IMLUNAR</h2>
+                    </div>
+                    <p class="about-intro">
+                        <strong>IMLUNAR</strong> è uno studio digitale indipendente fondato a Modena, nato per
+                        offrire soluzioni web concrete ad attività locali che vogliono distinguersi.
+                        <br><br>
+                        A differenza delle grandi web agency generaliste, unisco la <strong>precisione tecnica
+                            ingegneristica</strong> alla creatività visiva, senza filtri o intermediari.
+                        <br><br>
+                        Il mio obiettivo non è "venderti un sito", ma fornirti uno strumento di business che
+                        lavora per te, elimina lo stress tecnologico e ti rende finalmente indipendente dai
+                        vecchi metodi di passaparola.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="servizi" class="container">
+            <h2>Cosa creo per te</h2>
+            <ul class="services-list">
+                <li>
+                    <h4>Sito Web "Vetrina H24"</h4>
+                    <p>Piattaforme proprietarie, veloci e sicure. Sei proprietario del tuo traffico,
+                        non Instagram.</p>
+                </li>
+                <li>
+                    <h4>Rebranding Digitale</h4>
+                    <p>Do una nuova veste grafica alla tua attività per giustificare prezzi più alti
+                        ai tuoi clienti.</p>
+                </li>
+                <li>
+                    <h4>Sviluppo Web App Custom</h4>
+                    <p>Soluzioni tecniche su misura (React/Node) per esigenze specifiche che i
+                        template standard non risolvono.</p>
+                </li>
+                <li>
+                    <h4>Ottimizzazione Google (SEO)</h4>
+                    <p>Perché un sito bellissimo serve a poco se nessuno riesce a trovarlo quando
+                        cerca i tuoi servizi.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="faq" class="container">
+            <h2>Domande Frequenti</h2>
+            <p class="faq-intro">Tutto quello che vuoi sapere prima di iniziare.</p>
+            <div class="faq-list">
+                <details>
+                    <summary>Quanto costa un sito web?</summary>
+                    <p>I prezzi variano in base alla complessità del progetto. Una landing page ottimizzata
+                        parte da <strong>€800</strong>, un sito vetrina completo da <strong>€1200</strong>.
+                        Per web app e gestionali su misura il preventivo è personalizzato. Scrivimi e ti
+                        rispondo entro 24 ore con una stima precisa per la tua situazione.</p>
+                </details>
+                <details>
+                    <summary>Quanto tempo ci vuole per avere il sito online?</summary>
+                    <p>Un sito vetrina standard è pronto in <strong>7–14 giorni</strong> dalla raccolta dei
+                        contenuti. Progetti più complessi (web app, e-commerce) richiedono 4–8 settimane.
+                        I tempi dipendono anche dalla velocità con cui mi fornisci testi, immagini e feedback.</p>
+                </details>
+                <details>
+                    <summary>Posso modificare i contenuti da solo dopo la consegna?</summary>
+                    <p>Realizzo ogni sito da zero, senza WordPress o template preconfezionati. Questo significa
+                        che le modifiche le gestisco io: niente pannelli complicati da imparare, niente rischi di
+                        rompere qualcosa. Per chi ha bisogno di aggiornamenti periodici c'è un pacchetto manutenzione
+                        mensile a partire da €30/mese.</p>
+                </details>
+                <details>
+                    <summary>Lavori solo a Modena o anche fuori provincia?</summary>
+                    <p>Lavoro con clienti in tutta Italia completamente da remoto: videochiamate, email e WhatsApp
+                        bastano per gestire tutto senza perdere un colpo. La maggior parte dei miei clienti è in
+                        Emilia-Romagna, ma la distanza non è mai stata un problema.</p>
+                </details>
+                <details>
+                    <summary>Il sito sarà mio al 100%?</summary>
+                    <p>Assolutamente sì. Alla consegna trasferisco tutti i file, le credenziali del dominio
+                        e dell'hosting. Nessun abbonamento forzato, nessuna dipendenza da piattaforme terze.
+                        Il sito è un tuo asset, non un affitto.</p>
+                </details>
+            </div>
+        </section>
+
+        <section id="blog" class="container">
+            <h2>Risorse e Consigli</h2>
+            <p class="section-subtitle">Mini-guide per migliorare la tua presenza online e far crescere
+                il tuo business.</p>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <h3>Hai davvero bisogno di un sito web? La guida rapida per capirlo subito</h3>
+                    <p>Capisci in pochi minuti quando un sito è davvero necessario, cosa deve contenere
+                        e perché i social da soli non bastano.</p>
+                    <a href="articolo1-sito-web.html" class="blog-btn">Leggi l'articolo →</a>
+                </article>
+                <article class="blog-card">
+                    <h3>Come rendere la tua home page davvero efficace</h3>
+                    <p>La prima impressione conta: vediamo come guidare subito l'utente verso
+                        l'azione giusta.</p>
+                    <a href="articolo-homepage-efficace.html" class="blog-btn">Leggi l'articolo →</a>
+                </article>
+                <article class="blog-card">
+                    <h3>3 errori da evitare se vuoi vendere con il tuo sito web</h3>
+                    <p>I tre sbagli più comuni che impediscono a un sito di generare clienti — e come
+                        risolverli in modo semplice.</p>
+                    <a href="articolo-errori-sito.html" class="blog-btn">Leggi l'articolo →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contatti" class="container">
+            <h2>Pronto al decollo? 🚀</h2>
+            <p class="contact-subtitle">
+                Raccontami la tua situazione attuale.
+                Analizzerò la tua presenza online e ti proporrò la strategia migliore per il tuo settore.
+            </p>
+            <form name="contact" method="POST" data-netlify="true" class="contact-form" action="/success.html">
+                <input type="hidden" name="form-name" value="contact">
+
+                <div class="form-group">
+                    <label for="name">Nome e Cognome</label>
+                    <input type="text" id="name" name="name" placeholder="Es. Mario Rossi" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Azienda / Attività</label>
+                    <input type="text" id="company" name="company" placeholder="Es. Palestra Zeus" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Aziendale (o personale)</label>
+                    <input type="email" id="email" name="email" placeholder="info@azienda.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Di cosa hai bisogno?</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Vorrei automatizzare le prenotazioni..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Invia Candidatura Progetto</button>
+                <p class="contact-note">
+                    Preferisci scrivere direttamente?
+                    <a href="mailto:imlunarstudio@gmail.com">imlunarstudio@gmail.com</a>
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-socials">
+                <!-- ⚠️ Aggiorna l'href con il tuo handle TikTok corretto -->
+                <a href="https://www.tiktok.com/@imlunar_webdeveloper" target="_blank" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/imlunarstudio" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div style="text-align: center;">
+                <p>&copy; 2026 IMLUNAR Studio. Tutti i diritti riservati.</p>
+                <p style="font-size: 0.85rem; margin-top: 0.5rem; color: var(--secondary-text-color);">
+                    Modena, Italia ·
+                    <a href="privacy.html" style="color: var(--secondary-text-color); text-decoration: underline;">
+                        Privacy Policy</a>
+                </p>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Torna su</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
